@@ -1,0 +1,36 @@
+{
+  "name": "backend-project",
+  "version": "1.0.0",
+  "description": "SmartPark Car Repair Management System backend",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed:admin": "node -r dotenv/config src/utils/seedAdmin.js"
+  },
+  "keywords": [
+    "smartpark",
+    "crpms",
+    "express",
+    "mongodb"
+  ],
+  "author": "Codex",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "connect-mongo": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^9.6.2",
+    "morgan": "^1.10.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
